@@ -230,7 +230,7 @@ for i,(bones,col,eyecol,quadlike) in MODELS.items():
     im=noise(col,seed=len(i)*31+ord(i[0])); d=ImageDraw.Draw(im); d.rectangle([120,120,127,127],fill=eyecol+(255,))
     png(f'{A}/textures/entity/{i}.png', im)
     g=Image.new('RGBA',(128,128),(0,0,0,0))
-    if sum(eyecol)>60: ImageDraw.Draw(g).rectangle([120,120,127,127],fill=eyecol+(255,))
+    ImageDraw.Draw(g).rectangle([120,120,127,127],fill=eyecol+(255,))
     png(f'{A}/textures/entity/{i}_glowmask.png', g)
 
 # ---------- blocks ----------
