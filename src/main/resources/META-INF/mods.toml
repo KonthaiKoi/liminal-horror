@@ -4,7 +4,7 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="horror"
-version="1.0.0"
+version="1.0.1"
 displayName="Liminal Horror"
 description='''Story survival horror across layered dimensions.'''
 
